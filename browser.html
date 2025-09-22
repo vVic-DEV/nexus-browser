@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>nexBrowser</title>
+<style>
+    :root {
+        --bg-color: #1e1e1e;
+        --text-color: #f0f0f0;
+        --card-bg: #2c2c2c;
+        --accent-color: #00adee;
+        --btn-color: #00adee;
+        --btn-hover: #0087b3;
+    }
+    body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    header {
+        width: 100%;
+        background-color: var(--card-bg);
+        padding: 20px;
+        text-align: center;
+    }
+    header h1 {
+        font-size: 3rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        color: var(--accent-color);
+    }
+    header h1 .logo {
+        color: #004cff;
+    }
+    main {
+        max-width: 1000px;
+        width: 90%;
+        padding: 40px 0;
+    }
+    section {
+        margin-bottom: 60px;
+    }
+    section h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        color: var(--accent-color);
+    }
+    .download-btn {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 10px 15px;
+        background-color: var(--btn-color);
+        color: #fff;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: background-color 0.2s;
+    }
+    .download-btn:hover {
+        background-color: var(--btn-hover);
+    }
+    .features {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .feature-card {
+        background-color: var(--card-bg);
+        border-radius: 12px;
+        padding: 20px;
+        flex: 1 1 250px;
+        text-align: center;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .feature-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+    .screenshot {
+        width: 100%;
+        max-width: 600px;
+        border-radius: 12px;
+        border: 1px solid #444;
+        margin: 20px 0;
+    }
+    footer {
+        text-align: center;
+        padding: 20px;
+        border-top: 1px solid #444;
+        color: #888;
+    }
+</style>
+</head>
+<body>
+<header>
+    <h1><span class="logo">&lt;/&gt;</span> nexus browser</h1>
+</header>
+<main>
+    <section id="about">
+        <h2>About</h2>
+        <p>nexBrowser is a lightweight Windows browser built with C# and WebView2. It supports tabs, dark mode, bookmarks, and fast navigation.</p>
+        <a class="download-btn" href="downloads/Nexus browser zip" download>Download zip</a>
+    </section>
+
+    <section id="features">
+        <h2>Features</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>Tabbed Browsing</h3>
+                <p>Open multiple tabs and switch between them easily.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Dark Mode</h3>
+                <p>Modern dark theme for comfortable browsing.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Bookmarks</h3>
+                <p>Save and manage your favorite websites efficiently.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Fast Navigation</h3>
+                <p>Quick URL input and instant page loading with WebView2.</p>
+            </div>
+        </div>
+    </section>
+</main>
+<footer>
+    &copy; 2025 Vic Dev
+</footer>
+</body>
+</html>
